@@ -8,6 +8,14 @@ Analyze any public GitHub repository's issues, PRs, and more.
 
 No setup required - just enter a GitHub repository URL and start analyzing!
 
+## Support This Project
+
+This project is free and open source. If you find it useful, consider supporting its development:
+
+<a href="https://polar.sh/highfly-app"><img src="https://polar.sh/embed/subscribe.svg?org=highfly-app" /></a>
+
+You can also support us through [Polar.sh](https://polar.sh/highfly-app) for exclusive benefits and early access to new features.
+
 ## Features
 
 - **Issue Lifecycle Metrics**: Track response times, triage times, and resolution times
