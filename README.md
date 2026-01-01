@@ -1,5 +1,7 @@
 # GitHub Analytics
 
+[![Polar](https://polar.sh/embed/seeks-funding-shield.svg?org=highfly-app)](https://polar.sh/highfly-app)
+
 Analyze any public GitHub repository's issues, PRs, and more.
 
 ## Try it Online
@@ -7,6 +9,14 @@ Analyze any public GitHub repository's issues, PRs, and more.
 🌐 Use the hosted version at **[HighFly](https://highfly.app/analytics)**
 
 No setup required - just enter a GitHub repository URL and start analyzing!
+
+## Support This Project
+
+If you find this project useful, consider supporting its development:
+
+[![Subscribe on Polar](https://polar.sh/embed/subscribe.svg?org=highfly-app&label=Subscribe&darkmode)](https://polar.sh/highfly-app)
+
+You can also support us on [Polar](https://polar.sh/highfly-app) to help maintain and improve this project.
 
 ## Features
 
